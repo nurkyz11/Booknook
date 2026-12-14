@@ -1,0 +1,227 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="BookNook — your cozy online bookstore.">
+    <title>BookNook | Online Bookstore</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <a href="index.html" class="logo">BookNook<span>.</span></a>
+
+        <nav class="main-nav" aria-label="Main navigation">
+            <a href="#home">Home</a>
+            <a href="#books">Books</a>
+            <a href="register.html">Register</a>
+        </nav>
+
+        <a href="#cart" class="cart-link">
+            Cart (<span id="cart-count">0</span>)
+        </a>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">WELCOME TO BOOKNOOK</p>
+                <h1>Find your next favorite book.</h1>
+                <p>
+                    Explore stories, discover new ideas, and find books
+                    that stay with you.
+                </p>
+                <a href="#books" class="shop-button">Explore books</a>
+            </div>
+        </section>
+
+        <section class="books-section" id="books">
+            <div class="section-heading">
+                <p class="eyebrow">OUR COLLECTION</p>
+                <h2>Popular books</h2>
+                <p>Choose a book and add it to your cart.</p>
+            </div>
+
+            <div class="book-grid" id="book-list">
+
+                <article class="book-card" data-book-id="1">
+                    <div class="book-cover cover-one">
+                        <span>CLASSIC</span>
+                    </div>
+                    <div class="book-info">
+                        <p class="book-category">Classic Literature</p>
+                        <h3>1984</h3>
+                        <p class="book-author">George Orwell</p>
+                        <div class="book-bottom">
+                            <strong>850 сом</strong>
+                            <button class="add-to-cart" type="button"
+                                data-book-id="1">Add to cart</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="book-card" data-book-id="2">
+                    <div class="book-cover cover-two">
+                        <span>FICTION</span>
+                    </div>
+                    <div class="book-info">
+                        <p class="book-category">Fantasy</p>
+                        <h3>The Hobbit</h3>
+                        <p class="book-author">J.R.R. Tolkien</p>
+                        <div class="book-bottom">
+                            <strong>1,200 сом</strong>
+                            <button class="add-to-cart" type="button"
+                                data-book-id="2">Add to cart</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="book-card" data-book-id="3">
+                    <div class="book-cover cover-three">
+                        <span>ROMANCE</span>
+                    </div>
+                    <div class="book-info">
+                        <p class="book-category">Classic Literature</p>
+                        <h3>Pride and Prejudice</h3>
+                        <p class="book-author">Jane Austen</p>
+                        <div class="book-bottom">
+                            <strong>950 сом</strong>
+                            <button class="add-to-cart" type="button"
+                                data-book-id="3">Add to cart</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="book-card" data-book-id="4">
+                    <div class="book-cover cover-four">
+                        <span>ADVENTURE</span>
+                    </div>
+                    <div class="book-info">
+                        <p class="book-category">Adventure</p>
+                        <h3>Treasure Island</h3>
+                        <p class="book-author">Robert Louis Stevenson</p>
+                        <div class="book-bottom">
+                            <strong>780 сом</strong>
+                            <button class="add-to-cart" type="button"
+                                data-book-id="4">Add to cart</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="book-card" data-book-id="5">
+                    <div class="book-cover cover-five">
+                        <span>CLASSIC</span>
+                    </div>
+                    <div class="book-info">
+                        <p class="book-category">Classic Literature</p>
+                        <h3>The Great Gatsby</h3>
+                        <p class="book-author">F. Scott Fitzgerald</p>
+                        <div class="book-bottom">
+                            <strong>900 сом</strong>
+                            <button class="add-to-cart" type="button"
+                                data-book-id="5">Add to cart</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="book-card" data-book-id="6">
+                    <div class="book-cover cover-six">
+                        <span>FANTASY</span>
+                    </div>
+                    <div class="book-info">
+                        <p class="book-category">Fantasy</p>
+                        <h3>Alice's Adventures in Wonderland</h3>
+                        <p class="book-author">Lewis Carroll</p>
+                        <div class="book-bottom">
+                            <strong>820 сом</strong>
+                            <button class="add-to-cart" type="button"
+                                data-book-id="6">Add to cart</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="book-card" data-book-id="7">
+                    <div class="book-cover cover-seven">
+                        <span>MYSTERY</span>
+                    </div>
+                    <div class="book-info">
+                        <p class="book-category">Mystery</p>
+                        <h3>And Then There Were None</h3>
+                        <p class="book-author">Agatha Christie</p>
+                        <div class="book-bottom">
+                            <strong>1,050 сом</strong>
+                            <button class="add-to-cart" type="button"
+                                data-book-id="7">Add to cart</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="book-card" data-book-id="8">
+                    <div class="book-cover cover-eight">
+                        <span>PHILOSOPHY</span>
+                    </div>
+                    <div class="book-info">
+                        <p class="book-category">Philosophy</p>
+                        <h3>The Little Prince</h3>
+                        <p class="book-author">Antoine de Saint-Exupéry</p>
+                        <div class="book-bottom">
+                            <strong>700 сом</strong>
+                            <button class="add-to-cart" type="button"
+                                data-book-id="8">Add to cart</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="book-card" data-book-id="9">
+                    <div class="book-cover cover-nine">
+                        <span>DRAMA</span>
+                    </div>
+                    <div class="book-info">
+                        <p class="book-category">Classic Literature</p>
+                        <h3>Jane Eyre</h3>
+                        <p class="book-author">Charlotte Brontë</p>
+                        <div class="book-bottom">
+                            <strong>980 сом</strong>
+                            <button class="add-to-cart" type="button"
+                                data-book-id="9">Add to cart</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="book-card" data-book-id="10">
+                    <div class="book-cover cover-ten">
+                        <span>INSPIRATION</span>
+                    </div>
+                    <div class="book-info">
+                        <p class="book-category">Personal Growth</p>
+                        <h3>The Alchemist</h3>
+                        <p class="book-author">Paulo Coelho</p>
+                        <div class="book-bottom">
+                            <strong>1,100 сом</strong>
+                            <button class="add-to-cart" type="button"
+                                data-book-id="10">Add to cart</button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="cart-section" id="cart">
+            <h2>Your shopping cart</h2>
+            <p id="cart-message">Your cart is empty. Choose a book to get started!</p>
+            <div id="cart-items"></div>
+            <p class="cart-total">
+                Total: <strong id="cart-total">0 сом</strong>
+            </p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2026 BookNook. Made for book lovers.</p>
+    </footer>
+
+</body>
+</html>
